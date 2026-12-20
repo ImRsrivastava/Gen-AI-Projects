@@ -1,0 +1,26 @@
+# Virtual Environment
+env/
+venv/
+.venv/
+
+# Environment Variables / Secrets
+.env
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE / Editor
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
