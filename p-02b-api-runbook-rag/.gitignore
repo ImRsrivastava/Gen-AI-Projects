@@ -1,0 +1,47 @@
+# Virtual Environment
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Environment Variables / Secrets
+.env
+.env.*
+!.env.example
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Vector Stores / Persisted RAG Data
+storage/
+chroma_db/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs & Temporary Files
+*.log
+*.tmp
+*.temp
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
