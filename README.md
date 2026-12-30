@@ -1,4 +1,5 @@
-# GenAI Engineering Roadmap (CLI-First Production Track)
+## GenAI Engineering Roadmap (CLI-First Production Track)
+
 A structured, progressive roadmap of production-grade Generative AI projects built **CLI-first** (no FastAPI or web server overhead) to master architecture, clean separation of concerns, RAG pipelines, agentic workflows, evaluation, and observability.
 ---
 
